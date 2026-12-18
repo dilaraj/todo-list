@@ -10,6 +10,11 @@ export default {
     },
     devtool: "eval-source-map",
     devServer: {
+        port: 8080,
+        host: "0.0.0.0",
+        client: {
+            webSocketURL: "auto://0.0.0.0:0/ws",
+        },
         hot: true,
         watchFiles: ["./src/index.html"],
     }
