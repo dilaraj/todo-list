@@ -48,11 +48,7 @@ header {
 }
 
 #mymodal {
-    display: flex !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
-
+    display: flex;
     flex-direction: column;
     gap: 1em;
 
@@ -73,6 +69,10 @@ header {
 
     font-weight: 600;
     color: #17295B;
+}
+
+.close-modal {
+    cursor: pointer;
 }
 
 #mymodal form {

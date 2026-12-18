@@ -5,7 +5,7 @@ export const AddTaskForm = () => {
         <dialog id="mymodal">
             <div class="modal-header">
                 <span>Create a new task</span>
-                <span>&times;</span>
+                <span class="close-modal">&times;</span>
             </div>
             <div class="line"></div>
             <form>
@@ -30,5 +30,12 @@ export const AddTaskForm = () => {
     `
 
     const modal = document.querySelector("#mymodal");
+    const closeModal = document.querySelector(".close-modal")
     modal.showModal();
+
+    closeModal.addEventListener('click', () => {
+        modal.close();
+        modal.style.display = 'none';``
+    })
 }
+

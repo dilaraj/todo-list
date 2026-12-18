@@ -5,5 +5,3 @@ import { AddTaskForm } from './components/AddTaskForm.js';
 addTaskBtn.addEventListener('click', () => {
     AddTaskForm();
 })
-
-AddTaskForm();
