@@ -1,11 +1,9 @@
-import _ from 'lodash';
+const addTaskBtn = document.querySelector(".add-todo");
 
-function component() {
-    const element = document.createElement("div");
+import { AddTaskForm } from './components/AddTaskForm.js';
 
-    element.innerHTML = _.join(["Hello", "webpack"], " ");
+addTaskBtn.addEventListener('click', () => {
+    AddTaskForm();
+})
 
-    return element;
-}
-
-document.body.appendChild(component());
+AddTaskForm();

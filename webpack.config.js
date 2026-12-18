@@ -10,6 +10,7 @@ export default {
     },
     devtool: "eval-source-map",
     devServer: {
+        hot: true,
         watchFiles: ["./src/index.html"],
     }
 };
